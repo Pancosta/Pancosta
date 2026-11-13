@@ -5,7 +5,7 @@
 <h1 align="center">Hi 👋, I'm Gustavo Dantas</h1>
 
 <h3 align="center">
-Backend Developer Student focused on Laravel, PHP and Software Development
+Full Stack Developer focused on Laravel, PHP and Web Development
 </h3>
 
 <p align="center">
