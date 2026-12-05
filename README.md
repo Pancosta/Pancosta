@@ -14,6 +14,13 @@ Currently working with Laravel, PHP, MySQL, Docker and Linux.
 </p>
 
 <p align="center">
+  🌐 <b>Portfolio:</b> <a href="https://pancosta.noprumo.workers.dev" target="_blank">pancosta.noprumo.workers.dev</a> — my projects running live, with one-click demo logins.
+</p>
+
+<p align="center">
+  <a href="https://pancosta.noprumo.workers.dev" target="_blank">
+    <img src="https://img.shields.io/badge/Portfolio-1F8A5B?style=for-the-badge&logo=googlechrome&logoColor=white" />
+  </a>
   <a href="mailto:gdc2@discente.ifpe.edu.br" target="_blank">
     <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
