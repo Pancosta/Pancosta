@@ -18,18 +18,9 @@ Currently working with Laravel, PHP, MySQL, Docker and Linux.
 </p>
 
 <p align="center">
-  <a href="https://pancosta.noprumo.workers.dev" target="_blank">
-    <img src="https://img.shields.io/badge/Portfolio-1F8A5B?style=for-the-badge&logo=googlechrome&logoColor=white" />
-  </a>
-  <a href="mailto:gdc2@discente.ifpe.edu.br" target="_blank">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-  <a href="https://www.linkedin.com/in/pancosta/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="https://api.whatsapp.com/send?phone=5581994480950" target="_blank">
-    <img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" />
-  </a>
+  <a href="mailto:gdc2@discente.ifpe.edu.br" target="_blank"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+  <a href="https://www.linkedin.com/in/pancosta/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="https://api.whatsapp.com/send?phone=5581994480950" target="_blank"><img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" /></a>
 </p>
 
 ---
